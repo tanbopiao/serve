@@ -208,3 +208,15 @@ Made with [contrib.rocks](https://contrib.rocks).
 This repository is jointly operated and maintained by Amazon, Meta and a number of individual contributors listed in the [CONTRIBUTORS](https://github.com/pytorch/serve/graphs/contributors) file. For questions directed at Meta, please send an email to opensource@fb.com. For questions directed at Amazon, please send an email to torchserve@amazon.com. For all other questions, please open up an issue in this repository [here](https://github.com/pytorch/serve/issues).
 
 *TorchServe acknowledges the [Multi Model Server (MMS)](https://github.com/awslabs/multi-model-server) project from which it was derived*
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：pytorch/serve（已归档，末次提交 2025-03）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：PyTorch 官方模型服务框架 TorchServe 的保存样本：模型打包、推理服务、批处理与指标监控全链路
+- 保存价值：模型服务化（serving）的完整工程参照；归档后社区分叉的对照基准
+- 利用方案：深读（服务架构与 handler 机制）；考题待提炼（归档依赖失察：生产环境仍引用已归档框架）
